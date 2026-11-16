@@ -1,4 +1,5 @@
 #Table 
 - Season 1 basics [[s1]] [[s1-tips]]
 - Season 2 [[konkur/reviews/Automata-Teory/s2|s2]]
-- Season 2 [[konkur/reviews/Automata-Teory/s3|s3]]
+- Season 3 [[konkur/reviews/Automata-Teory/s3|s3]]
+- Season 4 [[konkur/reviews/Automata-Teory/s4|s4]]

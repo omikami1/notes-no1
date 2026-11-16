@@ -595,8 +595,8 @@
         "type": 3
       },
       "seed": 788839515,
-      "version": 156,
-      "versionNonce": 832887861,
+      "version": 158,
+      "versionNonce": 249358834,
       "isDeleted": false,
       "boundElements": [
         {
@@ -608,7 +608,7 @@
           "type": "arrow"
         }
       ],
-      "updated": 1789399670869,
+      "updated": 1793817231435,
       "link": null,
       "locked": false
     },
@@ -632,11 +632,11 @@
       "index": "aX",
       "roundness": null,
       "seed": 1959798229,
-      "version": 240,
-      "versionNonce": 1958014037,
+      "version": 242,
+      "versionNonce": 1717792878,
       "isDeleted": false,
       "boundElements": [],
-      "updated": 1789399670869,
+      "updated": 1793817231436,
       "link": null,
       "locked": false,
       "text": "study the books",
@@ -652,10 +652,10 @@
     {
       "id": "gKd6owosFQrymYG2TDsUi",
       "type": "arrow",
-      "x": 535.0575142125479,
-      "y": 396.11537630997447,
-      "width": 4.693911684339856,
-      "height": 171.72139590686092,
+      "x": 535.022523996441,
+      "y": 394.83529923204395,
+      "width": 4.728901900446704,
+      "height": 173.00147298479143,
       "angle": 0,
       "strokeColor": "#1e1e1e",
       "backgroundColor": "transparent",
@@ -671,8 +671,8 @@
         "type": 2
       },
       "seed": 933059131,
-      "version": 205,
-      "versionNonce": 1176266133,
+      "version": 218,
+      "versionNonce": 1438069422,
       "isDeleted": false,
       "boundElements": [
         {
@@ -680,7 +680,7 @@
           "id": "m_oe52jOovMO1cgmXz0Jx"
         }
       ],
-      "updated": 1789399670955,
+      "updated": 1793817231442,
       "link": null,
       "locked": false,
       "points": [
@@ -689,8 +689,8 @@
           0
         ],
         [
-          4.693911684339856,
-          171.72139590686092
+          4.728901900446704,
+          173.00147298479143
         ]
       ],
       "lastCommittedPoint": null,
@@ -707,8 +707,8 @@
     {
       "id": "m_oe52jOovMO1cgmXz0Jx",
       "type": "text",
-      "x": 378.6639862060547,
-      "y": 373.337890625,
+      "x": 427.72553786477636,
+      "y": 466.23129712515805,
       "width": 219.3578643798828,
       "height": 31.489554276493795,
       "angle": 0,
@@ -724,11 +724,11 @@
       "index": "aa",
       "roundness": null,
       "seed": 1535916219,
-      "version": 148,
-      "versionNonce": 1093376789,
+      "version": 149,
+      "versionNonce": 941397362,
       "isDeleted": false,
       "boundElements": [],
-      "updated": 1789399670869,
+      "updated": 1793817231438,
       "link": null,
       "locked": false,
       "text": "after 1 to 2 days",
