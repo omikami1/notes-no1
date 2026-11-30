@@ -5,3 +5,4 @@ season 1
 [[Sterling]]
 [[konkur/reviews/discrete/sigma|Sigma and basics]]
 [[konkur/reviews/discrete/s3|S3]] [[s3alt]]
+[[konkur/reviews/discrete/s4|s4]]
