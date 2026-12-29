@@ -15,10 +15,17 @@
       }
     },
     {
-      "query": "tag:#Table  ",
+      "query": "tag:#Table",
       "color": {
         "a": 1,
         "rgb": 2031360
+      }
+    },
+    {
+      "query": "tag:#Table2",
+      "color": {
+        "a": 1,
+        "rgb": 970717
       }
     }
   ],
@@ -32,6 +39,6 @@
   "repelStrength": 8.74544200256233,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 0.7039470966575986,
+  "scale": 0.7023319615912202,
   "close": true
 }

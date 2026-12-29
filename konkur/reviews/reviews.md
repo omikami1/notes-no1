@@ -2,3 +2,4 @@
 - discrete structure [discrete](konkur/reviews/discrete/discrete) 
 - logical-circutes [logical](konkur/reviews/logical/logical)
 - Automata-Teory [[Automata]]
+- Statistics and Probability [Statistics-and-Probability](konkur/reviews/Statistics-and-Probability/Statistics-and-Probability)
